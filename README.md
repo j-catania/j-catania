@@ -100,9 +100,7 @@ Frontend Architect and Expert [@societe-generale](https://github.com/societe-gen
 
 ### GitHub Stats :octocat:
 ![Stats](https://github-readme-stats.vercel.app/api?username=j-catania&theme=dark&hide_border=true&include_all_commits=false&count_private=true)  
-
 ![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=j-catania&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
-
 ![Contributions](https://github-readme-streak-stats.herokuapp.com/?user=j-catania&theme=dark&hide_border=true) 
 
 <!--
