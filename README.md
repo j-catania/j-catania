@@ -96,7 +96,7 @@ Frontend Architect and Expert [@societe-generale](https://github.com/societe-gen
 <!--[![test-reporter](https://github-readme-stats.vercel.app/api/pin/?username=dorny&repo=test-reporter&show_owner=true&theme=dark)](https://github.com/dorny/test-reporter)
 [![x-typing-text](https://github-readme-stats.vercel.app/api/pin/?username=j-catania&repo=x-typing-text&show_owner=true&theme=dark)](https://github.com/j-catania/x-typing-text)
 [![emusk](https://github-readme-stats.vercel.app/api/pin/?username=j-catania&repo=emusk&show_owner=true&theme=dark)](https://github.com/j-catania/emusk)-->
-[![TeslaSentinelViewer](https://github-readme-stats.vercel.app/api/pin/?username=j-catania&repo=TeslaSentinelViewer&show_owner=true&theme=dark)](https://github.com/j-catania/TeslaSentinelViewer)[![Sudoku](https://github-readme-stats.vercel.app/api/pin/?username=j-catania&repo=sudoku&show_owner=true&theme=dark)](https://github.com/j-catania/sudoku)
+[![TeslaSentinelViewer](https://github-readme-stats.vercel.app/api/pin/?username=j-catania&repo=TeslaSentinelViewer&show_owner=true&theme=dark)](https://github.com/j-catania/TeslaSentinelViewer)[![Sudoku](https://github-readme-stats.vercel.app/api/pin/?username=j-catania&repo=sudoku&show_owner=true&theme=dark)](https://github.com/j-catania/sudoku)[![LookUp](https://github-readme-stats.vercel.app/api/pin/?username=j-catania&repo=lookup&show_owner=true&theme=dark)](https://github.com/j-catania/lookup)[![Sudoku](https://github-readme-stats.vercel.app/api/pin/?username=j-catania&repo=chess&show_owner=true&theme=dark)](https://github.com/j-catania/chess)
 
 ### GitHub Stats :octocat:
 ![Stats](https://github-readme-stats.vercel.app/api?username=j-catania&theme=dark&hide_border=true&include_all_commits=false&count_private=true)  
