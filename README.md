@@ -12,6 +12,17 @@ Frontend Architect and Expert [@societe-generale](https://github.com/societe-gen
   <a target="_blank" href="https://hub.docker.com/u/juuu"><img height="32" width="32" src="https://cdn.simpleicons.org/docker"/></a>
 </p>
 
+### Websites I Build & Maintain 🌐
+| Website | Description | Tech Stack |
+|---|---|---|
+| [🔢 Sudoku](https://sudoku.jcatania.io) | No pressure. Just you and the grid. | `Static HTML/CSS/JS` |
+| [🛰️ Lookup](https://lookup.jcatania.io) | Interactive 3D globe for exploring orbits, air traffic, weather, and space objects. | `Static HTML/CSS/JS` |
+| [♟️ Chess](https://chess.jcatania.io) | Peer-to-peer chess in your browser. | `Static HTML/CSS/JS` |
+| [🫶 Kiwanis SSS](https://kiwanis.jcatania.io) | Nonprofit organization website. | `Next.js` · `MUI` · `MongoDB` |
+| [🫶 Shifters Toulon](https://shifters.jcatania.io) | Members-only intranet for organizing the nonprofit’s activities. | `Next.js` · `MUI` · `MongoDB` |
+
+
+
 ### Skills and Tools ⚡
 ![HTML5](https://img.shields.io/badge/html5-E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
@@ -93,10 +104,7 @@ Frontend Architect and Expert [@societe-generale](https://github.com/societe-gen
 ![GitHub Actions](https://img.shields.io/badge/github_actions-2088FF.svg?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ### Contributions 💻
-<!--[![test-reporter](https://github-readme-stats.vercel.app/api/pin/?username=dorny&repo=test-reporter&show_owner=true&theme=dark)](https://github.com/dorny/test-reporter)
-[![x-typing-text](https://github-readme-stats.vercel.app/api/pin/?username=j-catania&repo=x-typing-text&show_owner=true&theme=dark)](https://github.com/j-catania/x-typing-text)
-[![emusk](https://github-readme-stats.vercel.app/api/pin/?username=j-catania&repo=emusk&show_owner=true&theme=dark)](https://github.com/j-catania/emusk)-->
-[![TeslaSentinelViewer](https://github-readme-stats.vercel.app/api/pin/?username=j-catania&repo=TeslaSentinelViewer&show_owner=true&theme=dark)](https://github.com/j-catania/TeslaSentinelViewer)[![Sudoku](https://github-readme-stats.vercel.app/api/pin/?username=j-catania&repo=sudoku&show_owner=true&theme=dark)](https://github.com/j-catania/sudoku)[![LookUp](https://github-readme-stats.vercel.app/api/pin/?username=j-catania&repo=lookup&show_owner=true&theme=dark)](https://github.com/j-catania/lookup)[![Sudoku](https://github-readme-stats.vercel.app/api/pin/?username=j-catania&repo=chess&show_owner=true&theme=dark)](https://github.com/j-catania/chess)
+[![TeslaSentinelViewer](https://github-readme-stats.vercel.app/api/pin/?username=j-catania&repo=TeslaSentinelViewer&show_owner=true&theme=dark)](https://github.com/j-catania/TeslaSentinelViewer)[![Sudoku](https://github-readme-stats.vercel.app/api/pin/?username=j-catania&repo=sudoku&show_owner=true&theme=dark)](https://github.com/j-catania/sudoku)[![LookUp](https://github-readme-stats.vercel.app/api/pin/?username=j-catania&repo=lookup&show_owner=true&theme=dark)](https://github.com/j-catania/lookup)[![Chess](https://github-readme-stats.vercel.app/api/pin/?username=j-catania&repo=chess&show_owner=true&theme=dark)](https://github.com/j-catania/chess)
 
 ### GitHub Stats :octocat:
 ![Stats](https://github-readme-stats.vercel.app/api?username=j-catania&theme=dark&hide_border=true&include_all_commits=false&count_private=true)  
