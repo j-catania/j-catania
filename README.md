@@ -19,7 +19,7 @@ Frontend Architect and Expert [@societe-generale](https://github.com/societe-gen
 | [🛰️ Lookup](https://lookup.jcatania.io) | Interactive 3D globe for exploring orbits, air traffic, weather, and space objects. | `Static HTML/CSS/JS` |
 | [♟️ Chess](https://chess.jcatania.io) | Peer-to-peer chess in your browser. | `Static HTML/CSS/JS` |
 | [🫶 Kiwanis SSS](https://kiwanis.jcatania.io) | Nonprofit organization website. | `Next.js` · `MUI` · `MongoDB` |
-| [🫶 Shifters Toulon](https://shifters.jcatania.io) | Members-only intranet for organizing the nonprofit’s activities. | `Next.js` · `MUI` · `MongoDB` |
+| [🫶 Shifters GL Toulon](https://shifters.jcatania.io) | Members-only intranet for organizing the nonprofit’s activities. | `Next.js` · `MUI` · `MongoDB` |
 
 
 
